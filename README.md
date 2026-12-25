@@ -88,3 +88,8 @@ Revisión con criterios de arquitectura, rendimiento, UX/accesibilidad y segurid
 Límites honestos: textos legales y alérgenos son plantillas [VERIFICAR]; periféricos y NFC sin probar con equipos reales; PedidosYa y ARCA reales necesitan las cuentas y el certificado del comercio.
 
 Desarrollado por **VINCULAR BUSINESS** · Celular (387) 4484132 · https://www.vincularbusiness.com.ar/ · vincularbusiness@gmail.com · *“Tu idea, en buenas manos.”*
+
+## Mejoras de Vincular Business (24/12/2026)
+- Al marcar un artículo (toque, buscador o lector) el sistema pasa **siempre directo a la cantidad**; con Enter vuelve al buscador. En el celular aparece la barra de cantidad con − y +.
+- Menú lateral que se pliega solo o queda fijo, y barra superior con botones parejos. No cambia funciones ni datos.
+- Es una capa al final de `index.html` (`<script id="vb-mejoras">`). **Después de cada armado** hay que volver a aplicarla: `python3 <AlmacenRAVE>/tools/mejoras/inyectar.py index.html` (repetible).
