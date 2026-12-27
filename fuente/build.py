@@ -154,6 +154,10 @@ def pwa_files(d):
         return im
     for n in (180,192,512):icon(n).save(os.path.join(d,'app-%d.png'%n),optimize=True)
     icon(512,True).save(os.path.join(d,'app-512m.png'),optimize=True)
+    # Ícono propio del cliente (estándar de Vincular Business)
+    if os.path.exists('assets/pwa/app-512.png'):
+        import shutil
+        for n in('180','192','512','512m'):shutil.copy('assets/pwa/app-%s.png'%n,os.path.join(d,'app-%s.png'%n))
     ic=[{'src':'app-192.png','sizes':'192x192','type':'image/png'},{'src':'app-512.png','sizes':'512x512','type':'image/png'},{'src':'app-512m.png','sizes':'512x512','type':'image/png','purpose':'maskable'}]
     _bg='#0b0a0a' if PROFILE=='pizza' else '#242220'
     _bg='#0b0a0a' if PROFILE=='pizza' else '#242220'
